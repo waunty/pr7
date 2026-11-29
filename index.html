@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acid Mix — мій плейлист</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Acid Mix: плейлист із треками Athens, The Prodigy та esdeekid. Каталог, медіатека зі станами екрана, UI-Kit і відгуки.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <script src="tests.js" defer></script>
+</head>
+<body>
+
+
+<div class="page">
+
+  <header class="page__header">
+    <a class="logo" href="#catalog" aria-label="Acid Mix — на головну">
+      
+      <svg class="logo__icon" viewBox="0 0 48 48" width="40" height="40" role="img" aria-labelledby="logo-title">
+        <title id="logo-title">Логотип Acid Mix</title>
+        <circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M6 30 Q15 18 24 30 T42 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="24" cy="15" r="5" fill="currentColor"/>
+      </svg>
+      <span class="logo__text">Acid Mix</span>
+    </a>
+    <div class="header__tools">
+      <p class="session">Сесія <time id="session-timer" datetime="PT0M0S">00:00</time></p>
+      <nav aria-label="Основна навігація">
+        <ul class="nav">
+          <li><a href="#catalog">Каталог</a></li>
+          <li><a href="#library">Медіатека</a></li>
+          <li><a href="#uikit">UI-Kit</a></li>
+          <li><a href="#details">Специфікація</a></li>
+          <li><a href="#feedback">Відгуки</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn theme-toggle" data-theme-toggle type="button" aria-pressed="false" aria-label="Увімкнути світлу тему">
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path d="M21 14.5A9 9 0 0 1 9.5 3 9 9 0 1 0 21 14.5z" fill="currentColor"/>
+        </svg>
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.5" fill="currentColor"/>
+          <path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="page__main">
+
+    <section class="view view--catalog" id="catalog" aria-label="Каталог">
+
+    <section class="cover" aria-label="Обкладинка плейлиста">
+     
+      <img
+        class="cover__img"
+        src="cover-800.webp"
+        srcset="cover-400.webp 400w,
+                cover-800.webp 800w,
+                cover-1200.webp 1200w"
+        sizes="(max-width: 700px) 90vw, 360px"
+        width="800" height="800"
+        loading="lazy"
+        alt="Обкладинка плейлиста Acid Mix: зелений градієнт із концентричними колами та кислотно-жовтим диском у центрі">
+    </section>
+
+    <section class="info" id="info" aria-labelledby="album-title">
+      <p class="info__badge">Плейлист</p>
+      <h1 id="album-title">Acid Mix</h1>
+      <p class="info__artist">Тут: <strong>Athens, The Prodigy, esdeekid</strong></p>
+      <p class="info__text">
+        Мікс із треків, які зараз слухаю. Трохи важкої електроніки і трохи реп-агресії.
+      </p>
+      <button class="btn btn--primary btn--pulse" type="button">
+        
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path d="M8 5v14l11-7z" fill="currentColor"/>
+        </svg>
+        Слухати зараз
+      </button>
+    </section>
+
+    <section class="tracks" id="tracks" aria-labelledby="tracks-title">
+      <h2 id="tracks-title">Трек-лист</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption class="visually-hidden">Список треків плейлиста Acid Mix</caption>
+          <thead>
+            <tr>
+              <th scope="col">№</th>
+              <th scope="col">Виконавець</th>
+              <th scope="col">Назва</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Athens</td><td>Deadmarried</td></tr>
+            <tr><td>2</td><td>The Prodigy</td><td>Breathe</td></tr>
+            <tr><td>3</td><td>The Prodigy</td><td>Diesel Power</td></tr>
+            <tr><td>4</td><td>esdeekid</td><td>Phantom</td></tr>
+            <tr><td>5</td><td>esdeekid</td><td>4 Raws</td></tr>
+          </tbody>
+          <tfoot>
+           
+            <tr>
+              <th scope="row" colspan="2">Всього треків</th>
+              <td>5</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+    </section>
+
+    <section class="view view--page is-hidden" id="library" aria-labelledby="library-title">
+      <h2 id="library-title" tabindex="-1">Медіатека</h2>
+      <p class="view__lead">
+        Один екран може бути в чотирьох станах: завантаження, дані, порожній список і помилка.
+        Перемикай їх кнопками нижче або користуйся інтерфейсом: пошук, видалення, оновлення.
+      </p>
+
+      <div class="state-tools">
+        <div class="state-switcher" role="group" aria-label="Панель тестування станів">
+          <span class="state-switcher__label">Стан екрана</span>
+          <button class="btn btn--secondary btn--sm" type="button" data-set-state="content" aria-pressed="true">Дані</button>
+          <button class="btn btn--secondary btn--sm" type="button" data-set-state="loading" aria-pressed="false">Завантаження</button>
+          <button class="btn btn--secondary btn--sm" type="button" data-set-state="empty" aria-pressed="false">Порожній</button>
+          <button class="btn btn--secondary btn--sm" type="button" data-set-state="error" aria-pressed="false">Помилка</button>
+        </div>
+
+        <div class="library-toolbar">
+          <div class="field">
+            <label for="lib-search">Пошук треків</label>
+            <input class="input" id="lib-search" type="search" placeholder="Назва або виконавець" autocomplete="off">
+          </div>
+          <button class="btn btn--primary" type="button" id="lib-refresh">Оновити</button>
+          <label class="check" for="lib-fail">
+            <input id="lib-fail" type="checkbox"> Імітувати збій під час оновлення
+          </label>
+        </div>
+      </div>
+
+      <div class="states" aria-live="polite">
+
+        <div class="state is-hidden" data-state="loading" role="status" aria-busy="true">
+          <span class="visually-hidden">Завантаження списку треків…</span>
+          <ul class="card-grid" aria-hidden="true">
+            <li class="card card--skeleton"><span class="skeleton-line skeleton-line--short"></span><span class="skeleton-line skeleton-line--wide"></span><span class="skeleton-line skeleton-line--mid"></span><span class="skeleton-line skeleton-line--btn"></span></li>
+            <li class="card card--skeleton"><span class="skeleton-line skeleton-line--short"></span><span class="skeleton-line skeleton-line--wide"></span><span class="skeleton-line skeleton-line--mid"></span><span class="skeleton-line skeleton-line--btn"></span></li>
+            <li class="card card--skeleton"><span class="skeleton-line skeleton-line--short"></span><span class="skeleton-line skeleton-line--wide"></span><span class="skeleton-line skeleton-line--mid"></span><span class="skeleton-line skeleton-line--btn"></span></li>
+            <li class="card card--skeleton"><span class="skeleton-line skeleton-line--short"></span><span class="skeleton-line skeleton-line--wide"></span><span class="skeleton-line skeleton-line--mid"></span><span class="skeleton-line skeleton-line--btn"></span></li>
+          </ul>
+        </div>
+
+        <div class="state" data-state="content">
+          <p class="library__count" id="lib-count"></p>
+          <ul class="card-grid" id="lib-list"></ul>
+        </div>
+
+        <div class="state is-hidden" data-state="empty">
+          <div class="state-box">
+            <svg class="state-box__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="6.5" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="16.5" cy="16" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M3 3l18 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <h3 id="empty-title">Нічого не знайдено</h3>
+            <p class="state-box__text" id="empty-text">За цим запитом треків немає. Спробуй іншу назву або скинь фільтр.</p>
+            <button class="btn btn--primary" type="button" id="empty-action">Скинути фільтр</button>
+          </div>
+        </div>
+
+        <div class="state is-hidden" data-state="error" role="alert">
+          <div class="state-box state-box--error">
+            <svg class="state-box__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 3L2 21h20L12 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M12 10v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="12" cy="18" r="1" fill="currentColor"/>
+            </svg>
+            <h3>Не вдалося завантажити медіатеку</h3>
+            <p class="state-box__text">Сервер тимчасово недоступний. Код помилки: <code>ERR_NETWORK_503</code></p>
+            <button class="btn btn--primary" type="button" id="error-retry">Повторити спробу</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="view view--page is-hidden" id="uikit" aria-labelledby="uikit-title">
+      <h2 id="uikit-title" tabindex="-1">UI-Kit / Дизайн-система</h2>
+      <p class="view__lead">
+        Усі компоненти стилізовані лише семантичними та компонентними токенами з <code>tokens.css</code>.
+        Тема змінюється атрибутом <code>data-theme</code> на <code>&lt;html&gt;</code>: класи компонентів лишаються тими самими.
+      </p>
+      <button class="btn btn--secondary" type="button" data-theme-toggle aria-pressed="false">
+        Тема: <span data-theme-name>темна</span>
+      </button>
+
+      <h3>Кнопки</h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption class="visually-hidden">Кнопки у різних станах</caption>
+          <thead>
+            <tr>
+              <th scope="col">Тип</th>
+              <th scope="col">Default</th>
+              <th scope="col">Hover</th>
+              <th scope="col">Focus</th>
+              <th scope="col">Disabled</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Primary</th>
+              <td><button class="btn btn--primary" type="button">Кнопка</button></td>
+              <td><button class="btn btn--primary is-hover" type="button">Кнопка</button></td>
+              <td><button class="btn btn--primary is-focus" type="button">Кнопка</button></td>
+              <td><button class="btn btn--primary" type="button" disabled>Кнопка</button></td>
+            </tr>
+            <tr>
+              <th scope="row">Secondary</th>
+              <td><button class="btn btn--secondary" type="button">Кнопка</button></td>
+              <td><button class="btn btn--secondary is-hover" type="button">Кнопка</button></td>
+              <td><button class="btn btn--secondary is-focus" type="button">Кнопка</button></td>
+              <td><button class="btn btn--secondary" type="button" disabled>Кнопка</button></td>
+            </tr>
+            <tr>
+              <th scope="row">Danger</th>
+              <td><button class="btn btn--danger" type="button">Кнопка</button></td>
+              <td><button class="btn btn--danger is-hover" type="button">Кнопка</button></td>
+              <td><button class="btn btn--danger is-focus" type="button">Кнопка</button></td>
+              <td><button class="btn btn--danger" type="button" disabled>Кнопка</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Текстові поля</h3>
+      <div class="kit-grid">
+        <div class="field">
+          <label for="kit-default">Default</label>
+          <input class="input" id="kit-default" type="text" placeholder="Введи текст">
+        </div>
+        <div class="field">
+          <label for="kit-focus">Focus</label>
+          <input class="input is-focus" id="kit-focus" type="text" value="Активне поле">
+        </div>
+        <div class="field">
+          <label for="kit-disabled">Disabled</label>
+          <input class="input" id="kit-disabled" type="text" value="Недоступне поле" disabled>
+        </div>
+        <div class="field field--error">
+          <label for="kit-error">Error</label>
+          <input class="input" id="kit-error" type="email" value="не-e-mail" aria-invalid="true" aria-describedby="kit-error-msg">
+          <p class="field__error" id="kit-error-msg">Введи коректний e-mail.</p>
+        </div>
+      </div>
+
+      <h3>Картка</h3>
+      <div class="kit-grid">
+        <div class="kit-cell">
+          <span class="kit-cell__label">Default</span>
+          <article class="card">
+            <span class="card__index">№ 4</span>
+            <h4 class="card__title">Phantom</h4>
+            <p class="card__meta">esdeekid</p>
+          </article>
+        </div>
+        <div class="kit-cell">
+          <span class="kit-cell__label">Hover</span>
+          <article class="card is-hover">
+            <span class="card__index">№ 4</span>
+            <h4 class="card__title">Phantom</h4>
+            <p class="card__meta">esdeekid</p>
+          </article>
+        </div>
+        <div class="kit-cell">
+          <span class="kit-cell__label">Error</span>
+          <article class="card card--error">
+            <span class="card__index">№ 4</span>
+            <h4 class="card__title">Phantom</h4>
+            <p class="card__error">Не вдалося завантажити трек</p>
+          </article>
+        </div>
+      </div>
+
+      <h3>Семантичні токени</h3>
+      <ul class="swatches">
+        <li class="swatch"><span class="swatch__chip swatch__chip--bg"></span><code>--color-bg</code></li>
+        <li class="swatch"><span class="swatch__chip swatch__chip--surface"></span><code>--color-surface</code></li>
+        <li class="swatch"><span class="swatch__chip swatch__chip--surface-strong"></span><code>--color-surface-strong</code></li>
+        <li class="swatch"><span class="swatch__chip swatch__chip--text"></span><code>--color-text</code></li>
+        <li class="swatch"><span class="swatch__chip swatch__chip--muted"></span><code>--color-text-muted</code></li>
+        <li class="swatch"><span class="swatch__chip swatch__chip--primary"></span><code>--color-primary</code></li>
+        <li class="swatch"><span class="swatch__chip swatch__chip--accent"></span><code>--color-accent</code></li>
+        <li class="swatch"><span class="swatch__chip swatch__chip--danger"></span><code>--color-danger</code></li>
+      </ul>
+    </section>
+
+    <section class="view view--page is-hidden" id="details" aria-labelledby="details-title">
+      <h2 id="details-title" tabindex="-1">Специфікація проєкту</h2>
+      <p class="view__lead">
+        Ця сторінка — односторінковий додаток (SPA). Сервер віддав один HTML-файл, а перемикання між
+        розділами виконує JavaScript: він показує потрібну секцію й ховає решту. Документ не
+        перезавантажується, тому плеєр унизу й таймер угорі працюють без перерв.
+      </p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption class="visually-hidden">Технології, використані в проєкті</caption>
+          <thead>
+            <tr>
+              <th scope="col">Технологія</th>
+              <th scope="col">Де застосовано</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Семантичний HTML5</td><td><code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>footer</code></td></tr>
+            <tr><td>CSS Grid і змінні</td><td>макет розділів, світла й темна тема</td></tr>
+            <tr><td>Vanilla JS (ES6+)</td><td>маршрутизація, форма відгуків, лайки, модальне вікно</td></tr>
+            <tr><td>Подія <code>hashchange</code></td><td>перемикання розділів без перезавантаження</td></tr>
+            <tr><td><code>setInterval</code> і <code>&lt;audio&gt;</code></td><td>індикатори збереження стану</td></tr>
+            <tr><td><code>localStorage</code></td><td>тема, лайки, відгуки</td></tr>
+            <tr><td>CSS Custom Properties</td><td>дизайн-токени у <code>tokens.css</code>, тема через <code>[data-theme]</code></td></tr>
+            <tr><td><code>setTimeout</code></td><td>імітація завантаження в медіатеці</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>MPA проти SPA</h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption class="visually-hidden">Порівняння багатосторінкового та односторінкового додатків</caption>
+          <thead>
+            <tr>
+              <th scope="col">Критерій</th>
+              <th scope="col">MPA</th>
+              <th scope="col">SPA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Перехід за посиланням</td><td>новий запит GET і повний HTML</td><td>зміна DOM у браузері</td></tr>
+            <tr><td>Стан скриптів і медіа</td><td>скидається</td><td>зберігається</td></tr>
+            <tr><td>Перше завантаження</td><td>швидке, HTML уже готовий</td><td>довше, спершу завантажується JS</td></tr>
+            <tr><td>SEO</td><td>просте</td><td>складніше без SSR чи SSG</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Етапи розробки</h3>
+      <ul class="stages">
+        <li><strong>ПР 3</strong> — макет на CSS Grid, адаптивні зображення, таблиця, SVG, анімації</li>
+        <li><strong>ПР 3.1</strong> — веб-типографіка: шрифтова пара, запасні стеки</li>
+        <li><strong>ПР 4</strong> — DOM, події та BOM: форма, тема, модальне вікно</li>
+        <li><strong>ПР 5</strong> — SPA: маршрутизація на <code>hashchange</code>, глобальний стан</li>
+        <li><strong>ПР 6</strong> — стани екрана (loading, content, empty, error) і трирівневі дизайн-токени</li>
+      </ul>
+    </section>
+
+
+    <section class="view view--page reviews is-hidden" id="feedback" aria-labelledby="reviews-title">
+      <h2 id="reviews-title" tabindex="-1">Зворотний зв’язок</h2>
+      <div class="reviews__grid">
+        <form class="review-form" id="review-form" novalidate>
+          <div class="field">
+            <label for="rv-name">Ім’я</label>
+            <input class="input" id="rv-name" name="name" type="text" maxlength="50" autocomplete="name" placeholder="Як тебе звати?">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="rv-email">E-mail <span class="field__note">(не публікується)</span></label>
+            <input class="input" id="rv-email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="rv-text">Відгук</label>
+            <textarea class="input" id="rv-text" name="text" rows="4" maxlength="300" placeholder="Що скажеш про плейлист?"></textarea>
+            <p class="field__meta"><span class="field__error" role="alert"></span><span class="char-count" id="char-count">0/300</span></p>
+          </div>
+          <button class="btn btn--primary" type="submit">Надіслати</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+
+        <div class="reviews__list-wrap">
+          <p class="reviews__count">Відгуків: <strong id="reviews-count">0</strong></p>
+          <p class="reviews__empty" id="reviews-empty">Поки що немає відгуків. Будь першим!</p>
+          <ul class="reviews__list" id="reviews-list"></ul>
+          <button class="link-btn is-hidden" id="reviews-clear" type="button">Очистити відгуки</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="page__footer" id="footer">
+    <ul class="social">
+      <li>
+        <button class="like" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.4 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z" fill="currentColor"/>
+          </svg>
+          <span class="visually-hidden">Подобається:</span>
+          <span class="like__count">0</span>
+        </button>
+      </li>
+      <li>
+        <button class="share-btn" type="button" aria-label="Поділитися" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <path d="M18 16a3 3 0 0 0-2.1.9l-7-4a3 3 0 0 0 0-1.8l7-4A3 3 0 1 0 15 5a3 3 0 0 0 .1.8l-7 4a3 3 0 1 0 0 4.4l7.1 4.1A3 3 0 1 0 18 16z" fill="currentColor"/>
+          </svg>
+        </button>
+      </li>
+    </ul>
+  </footer>
+
+  
+  <footer class="player" id="player" aria-label="Глобальний аудіоплеєр">
+    <div class="player__eq" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <p class="player__title">Зараз грає: <strong>Demo — Acid Mix</strong><span class="player__hint">Пробіл — пауза / відтворення</span></p>
+    <audio class="player__audio" controls preload="metadata">
+      <source src="demo.mp3" type="audio/mpeg">
+      <source src="demo.ogg" type="audio/ogg">
+      Ваш браузер не підтримує елемент <code>audio</code>.
+    </audio>
+  </footer>
+
+</div>
+
+<div class="modal" id="share-modal" role="dialog" aria-modal="true" aria-labelledby="share-title">
+  <div class="modal__box">
+    <button class="modal__close" id="share-close" type="button" aria-label="Закрити">&times;</button>
+    <h3 id="share-title">Поділитися плейлистом</h3>
+    <p class="modal__text">Скопіюй посилання та надішли другу:</p>
+    <div class="modal__row">
+      <input class="input" id="share-link" type="text" readonly aria-label="Посилання на сторінку">
+      <button class="btn btn--primary" id="share-copy" type="button">Копіювати</button>
+    </div>
+    <p class="form-status" id="share-status" role="status"></p>
+  </div>
+</div>
+
+<button class="to-top" id="to-top" type="button" aria-label="Нагору">&uarr;</button>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+:root {
+  /* Primitive Tokens */
+  --lime-400: #b6ff00;
+  --lime-600: #3f8f00;
+  --lime-50: #eaffd6;
+  --mint-400: #00ff9d;
+  --mint-600: #00a86b;
+  --green-950: #0a1208;
+  --green-900: #132010;
+  --green-800: #1f3a12;
+  --green-100: #dff3b8;
+  --green-50: #f3ffe0;
+  --moss-400: #94bd6e;
+  --moss-700: #4a6a22;
+  --ink-900: #10200a;
+  --red-300: #ff94a8;
+  --red-400: #ff6b86;
+  --red-600: #c4123b;
+  --red-800: #8f0d2b;
+  --white: #ffffff;
+  --white-a10: rgba(255, 255, 255, 0.1);
+  --black-a12: rgba(0, 0, 0, 0.12);
+  --black-a75: rgba(0, 0, 0, 0.75);
+  --green-900-a95: rgba(19, 32, 16, 0.95);
+  --white-a95: rgba(255, 255, 255, 0.95);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  --text-xs: 0.8rem;
+  --text-sm: 0.9rem;
+  --text-md: 1rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-display: clamp(1.8rem, 4.5vw, 2.8rem);
+  --text-code: 0.85em;
+
+  --leading-tight: 1.2;
+  --leading-base: 1.6;
+  --leading-none: 1;
+  --tracking-wide: 1px;
+
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-ui: "Montserrat", "Inter", system-ui, sans-serif;
+  --font-display: "Unbounded", "Montserrat", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+
+  --border-1: 1px;
+  --border-2: 2px;
+  --border-3: 3px;
+  --border-4: 4px;
+
+  --duration-1: 0.25s;
+  --duration-2: 0.3s;
+  --duration-3: 0.4s;
+  --duration-4: 0.6s;
+  --duration-5: 0.9s;
+  --ease: ease;
+
+  --size-control: 40px;
+  --size-fab: 44px;
+  --size-icon-lg: 56px;
+  --container-max: 1100px;
+  --modal-max: 480px;
+}
+
+:root,
+[data-theme="dark"] {
+  /* Semantic Tokens */
+  --color-bg: var(--green-950);
+  --color-surface: var(--green-900);
+  --color-surface-strong: var(--green-800);
+  --color-text: var(--lime-50);
+  --color-text-muted: var(--moss-400);
+  --color-primary: var(--lime-400);
+  --color-on-primary: var(--green-950);
+  --color-accent: var(--mint-400);
+  --color-on-accent: var(--green-950);
+  --color-danger: var(--red-400);
+  --color-danger-strong: var(--red-300);
+  --color-on-danger: var(--green-950);
+  --color-success: var(--mint-400);
+  --color-border: var(--white-a10);
+  --color-overlay: var(--black-a75);
+  --color-player-bg: var(--green-900-a95);
+  --color-focus-ring: color-mix(in srgb, var(--color-primary) 30%, transparent);
+  --color-skeleton-shine: color-mix(in srgb, var(--color-surface-strong) 70%, var(--color-text));
+}
+
+[data-theme="light"] {
+  --color-bg: var(--green-50);
+  --color-surface: var(--white);
+  --color-surface-strong: var(--green-100);
+  --color-text: var(--ink-900);
+  --color-text-muted: var(--moss-700);
+  --color-primary: var(--lime-600);
+  --color-on-primary: var(--white);
+  --color-accent: var(--mint-600);
+  --color-on-accent: var(--ink-900);
+  --color-danger: var(--red-600);
+  --color-danger-strong: var(--red-800);
+  --color-on-danger: var(--white);
+  --color-success: var(--mint-600);
+  --color-border: var(--black-a12);
+  --color-overlay: var(--black-a75);
+  --color-player-bg: var(--white-a95);
+}
+
+:root,
+[data-theme] {
+  /* Component Tokens */
+  --btn-gap: var(--space-2);
+  --btn-padding-y: var(--space-3);
+  --btn-padding-x: var(--space-6);
+  --btn-radius: var(--radius-pill);
+  --btn-font: var(--font-ui);
+  --btn-font-size: var(--text-sm);
+  --btn-primary-bg: var(--color-primary);
+  --btn-primary-fg: var(--color-on-primary);
+  --btn-primary-bg-hover: var(--color-accent);
+  --btn-primary-fg-hover: var(--color-on-accent);
+  --btn-secondary-fg: var(--color-primary);
+  --btn-secondary-border: var(--color-primary);
+  --btn-secondary-bg-hover: var(--color-surface-strong);
+  --btn-danger-bg: var(--color-danger);
+  --btn-danger-fg: var(--color-on-danger);
+  --btn-danger-bg-hover: var(--color-danger-strong);
+  --btn-disabled-bg: var(--color-surface-strong);
+  --btn-disabled-fg: var(--color-text-muted);
+  --btn-focus-outline: var(--border-3) solid var(--color-text);
+
+  --input-bg: var(--color-bg);
+  --input-fg: var(--color-text);
+  --input-border: var(--color-surface-strong);
+  --input-border-focus: var(--color-primary);
+  --input-border-error: var(--color-danger);
+  --input-border-ok: var(--color-success);
+  --input-radius: var(--radius-md);
+  --input-padding: var(--space-3) var(--space-4);
+  --input-label-fg: var(--color-text-muted);
+  --input-focus-shadow: 0 0 0 var(--border-3) var(--color-focus-ring);
+
+  --card-bg: var(--color-surface);
+  --card-border: var(--color-surface-strong);
+  --card-border-hover: var(--color-primary);
+  --card-border-error: var(--color-danger);
+  --card-radius: var(--radius-lg);
+  --card-padding: var(--space-5);
+
+  --shadow-hard: var(--space-2) var(--space-2) 0 var(--color-accent);
+  --shadow-hard-hover: var(--space-3) var(--space-3) 0 var(--color-accent);
+  --shadow-pulse-from: 0 0 0 0 color-mix(in srgb, var(--color-primary) 60%, transparent);
+  --shadow-pulse-to: 0 0 0 var(--space-4) transparent;
+
+  --skeleton-base: var(--color-surface-strong);
+  --skeleton-shine: var(--color-skeleton-shine);
+}
