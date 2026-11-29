@@ -41,7 +41,7 @@ Navigation, категорії Accessibility, Best Practices, SEO.
 ## 4. Модульні перевірки
 
 - Чисті функції в `app.js` не читають DOM: `validateInput(kind, value)`, `isValidState(state)`, `isValidRoute(id)`, `filterTracks(list, text)`.
-- `tests.js` підключено після `app.js` з атрибутом `defer`. Функція `runUnitTests()` містить 26 викликів `console.assert()`: валідні значення, порожній рядок, рядок із пробілами, `null`, число, невідомі стани і маршрути, пошук без урахування регістру.
+- `tests.js` підключено після `app.js` з атрибутом `defer`. Функція `runUnitTests()` містить 27 викликів `console.assert()`: валідні значення, порожній рядок, рядок із пробілами, `null`, число, невідомі стани і маршрути, пошук без урахування регістру.
 - Запускається під час завантаження сторінки. У Console повідомлень `Assertion failed` немає. Тести нічого не пишуть у DOM і `localStorage`.
 
 ## 5. Безпека
